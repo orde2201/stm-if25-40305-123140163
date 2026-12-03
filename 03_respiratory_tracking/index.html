@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Respiratory Tracking</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Respiratory Tracking</h1><p>IF25-40305 · Tugas 3 · NIM 123140163</p></header>
+<p class="tips">Duduk tegak dan diam menghadap kamera, jarak sekitar 50–100 cm, kedua bahu terlihat utuh, cahaya cukup dari depan. Video diproses di browser, tidak disimpan atau diunggah.</p>
+<main>
+  <section>
+    <div class="row">
+      <button id="start">Mulai kamera</button>
+      <button data-method="A">Metode A (klasik)</button>
+      <button data-method="B">Metode B (pose)</button>
+      <button id="reset">Reset sinyal</button>
+    </div>
+    <canvas id="view" width="640" height="480"></canvas>
+    <p id="status">Kamera belum aktif.</p>
+  </section>
+  <section>
+    <div class="bpm"><b id="bpm">--</b> napas/menit <span id="bpmNote"></span></div>
+    <label>Sinyal mentah (30 detik)</label><canvas id="raw" width="600" height="150"></canvas>
+    <label>Setelah preprocessing</label><canvas id="proc" width="600" height="150"></canvas>
+    <div class="row"><span id="fps"></span><button id="csv">Unduh sinyal (CSV)</button></div>
+  </section>
+</main>
+<script src="config.js"></script><script src="dsp.js"></script><script type="module" src="app.js"></script>
+</body>
+</html>
