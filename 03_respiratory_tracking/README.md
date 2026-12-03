@@ -3,7 +3,7 @@
 IF25-40305 Sistem Teknologi Multimedia, Tugas 3 (individu). NIM 123140163.
 
 - **URL app:** https://orde2201.github.io/stm-if25-40305-123140163/03_respiratory_tracking/
-- **Video demo:** _isi link_
+- **Video demo:** https://drive.google.com/file/d/1Gl8HW652Uof1eIQU7fcaC4rCvp7bgDi-/view?usp=sharing
 
 Aplikasi webcam di browser yang melacak gerakan napas, menampilkan sinyal sekitar 30 detik terakhir, dan memperkirakan laju napas per menit.
 
