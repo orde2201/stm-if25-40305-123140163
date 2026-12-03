@@ -61,9 +61,11 @@ Metode B: [Webcam Frame] -> [MediaPipe Pose Lite] -> [Landmark Bahu Kiri & Kanan
 
 ## Sinyal sebelum dan sesudah preprocessing
 <!-- Simpan tangkapan layar di img/ dengan nama di bawah, lalu tulis pengaruhnya pada angka napas. -->
+metode A
 ![Metode A](img/methodA.png)
 
-![Metode B](img/metodeB.png)
+metode B
+![Metode B](img/methodB.png)
 
 ## Uji mandiri (hitung manual 1 menit)
 Galat = |app − manual|.
